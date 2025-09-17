@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rich's Lucky Draw Campaign - Customer Journey</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .section-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            margin-bottom: 2rem;
+            overflow: hidden;
+        }
+        .section-header {
+            padding: 1.5rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .section-content {
+            padding: 1.5rem;
+        }
+        .phone-mockup {
+            width: 100%;
+            max-width: 380px;
+            margin: 1.5rem auto;
+            border: 12px solid #1f2937;
+            border-radius: 40px;
+            background-color: #f9fafb;
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            position: relative;
+            aspect-ratio: 9 / 19.5;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .phone-mockup::before {
+            content: '';
+            position: absolute;
+            top: 0px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 25px;
+            background-color: #1f2937;
+            border-bottom-left-radius: 12px;
+            border-bottom-right-radius: 12px;
+            z-index: 10;
+        }
+        .mockup-content {
+            padding: 2rem 1.5rem;
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .mockup-btn {
+            display: inline-block;
+            background-color: #f59e0b;
+            color: #1f2937;
+            font-weight: 600;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            margin-top: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            transition: background-color 0.3s;
+        }
+        .mockup-btn:hover {
+            background-color: #d97706;
+        }
+        .system-note {
+            background-color: #f3f4f6;
+            border-left: 4px solid #f59e0b;
+            padding: 1rem;
+            border-radius: 0.25rem;
+            margin-top: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8 max-w-7xl">
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900">RICH'S LUCKY DRAW CAMPAIGN</h1>
+            <h2 class="mt-2 text-2xl font-semibold text-amber-600">NEW CUSTOMER JOURNEY - FIRST TIME SUBMISSION</h2>
+            <p class="mt-3 text-lg text-gray-600">Complete User Experience Flow Document</p>
+        </header>
+
+        <!-- Entry Methods -->
+        <div class="section-card">
+            <div class="section-header">
+                <h2 class="text-2xl font-bold text-gray-900"><i class="fa-solid fa-right-to-bracket mr-3 text-amber-500"></i>ENTRY METHODS</h2>
+            </div>
+            <div class="section-content">
+                <ol class="list-decimal list-inside space-y-4 text-lg">
+                    <li><strong class="font-semibold text-gray-900">PRIMARY:</strong> Scan QR Code at a participating shop.
+                        <ul class="list-disc list-inside ml-6 mt-2 text-base text-gray-600 space-y-1">
+                            <li>Automatically identifies the shop location.</li>
+                            <li class="font-mono bg-gray-100 p-2 rounded-md">URL: <span class="text-blue-600">campaign.richs.com.my/?shop_id=XXX</span></li>
+                        </ul>
+                    </li>
+                    <li><strong class="font-semibold text-gray-900">SECONDARY:</strong> Direct URL access.
+                        <ul class="list-disc list-inside ml-6 mt-2 text-base text-gray-600 space-y-1">
+                            <li>Manual shop selection is required by the customer.</li>
+                            <li class="font-mono bg-gray-100 p-2 rounded-md">URL: <span class="text-blue-600">campaign.richs.com.my</span></li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Step-by-Step Journey -->
+        <div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Step-by-Step Customer Journey</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Step 1: Landing Page -->
+                <div class="section-card">
+                    <div class="section-header"><h3 class="text-xl font-bold">STEP 1: CAMPAIGN LANDING PAGE</h3></div>
+                    <div class="section-content">
+                        <div class="phone-mockup">
+                            <div class="mockup-content">
+                                <h4 class="text-xl font-bold text-amber-600">RICH'S MEGA LUCKY DRAW 2025</h4>
+                                <p class="text-lg font-semibold my-2">WIN PRIZES WORTH UP TO RM50,000!</p>
+                                <img src="https://placehold.co/200x150/f59e0b/ffffff?text=Rich's+Product" alt="Rich's Product Image" class="mx-auto my-4 rounded-lg">
+                                <ul class="text-left space-y-2 text-gray-700">
+                                    <li><i class="fa-solid fa-check-circle text-green-500 mr-2"></i>Buy RM30+ of Rich's Products</li>
+                                    <li><i class="fa-solid fa-check-circle text-green-500 mr-2"></i>Upload Your Receipt</li>
+                                    <li><i class="fa-solid fa-check-circle text-green-500 mr-2"></i>Win Amazing Prizes</li>
+                                </ul>
+                                <div class="mt-auto">
+                                    <a href="#" class="mockup-btn">START NOW</a>
+                                    <p class="text-xs text-gray-500 mt-4">Campaign Period: 1 Jan - 31 Mar 2025</p>
+                                    <p class="text-xs text-gray-500">Terms & Conditions Apply</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="system-note"><p><strong class="font-semibold">Action:</strong> Customer taps [START NOW]</p></div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Contact Info -->
+                <div class="section-card">
+                    <div class="section-header"><h3 class="text-xl font-bold">STEP 2: CONTACT INFORMATION</h3></div>
+                    <div class="section-content">
+                        <div class="phone-mockup">
+                            <div class="mockup-content">
+                                <h4 class="text-lg font-bold">Enter Your Contact Info</h4>
+                                <p class="text-sm text-gray-600 mt-2 mb-4">We need this to notify you if you win and track your entries.</p>
+                                <div class="text-left text-sm mb-4">
+                                    <p class="font-semibold mb-2">Choose one:</p>
+                                    <label class="flex items-center"><input type="radio" name="contact" class="mr-2" checked> Mobile Number</label>
+                                    <label class="flex items-center mt-1"><input type="radio" name="contact" class="mr-2"> Email Address</label>
+                                </div>
+                                <div class="text-left text-sm mt-2">
+                                    <label class="font-semibold" for="phone">Mobile Number:</label>
+                                    <div class="flex items-center mt-1 border border-gray-300 rounded-md p-2 bg-white">
+                                        <span>+60</span>
+                                        <input type="text" id="phone" placeholder="123456789" class="w-full ml-2 bg-transparent focus:outline-none">
+                                    </div>
+                                </div>
+                                <div class="mt-auto">
+                                    <a href="#" class="mockup-btn">CONTINUE</a>
+                                    <p class="text-xs text-gray-500 mt-4"><i class="fa-solid fa-lock text-gray-400 mr-1"></i>Your data is secure & protected</p>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="system-note">
+                            <p class="font-semibold mb-2">System Process:</p>
+                            <ul class="list-disc list-inside text-sm">
+                                <li>Validates phone format (Malaysian).</li>
+                                <li>Checks if NEW customer.</li>
+                                <li>Proceeds to OTP verification.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: OTP Verification -->
+                <div class="section-card">
+                    <div class="section-header"><h3 class="text-xl font-bold">STEP 3: OTP VERIFICATION</h3></div>
+                    <div class="section-content">
+                        <div class="phone-mockup">
+                             <div class="mockup-content">
+                                <h4 class="text-lg font-bold">Verify Your Number</h4>
+                                <p class="text-sm text-gray-600 mt-2 mb-4">We've sent a 6-digit code to:<br><strong class="text-gray-800">+60 12-XXX-6789</strong></p>
+                                <label class="font-semibold text-sm">Enter verification code:</label>
+                                <div class="flex justify-center gap-2 my-2">
+                                    <input type="text" maxlength="1" class="w-10 h-12 text-center text-2xl border border-gray-300 rounded-md">
+                                    <input type="text" maxlength="1" class="w-10 h-12 text-center text-2xl border border-gray-300 rounded-md">
+                                    <input type="text" maxlength="1" class="w-10 h-12 text-center text-2xl border border-gray-300 rounded-md">
+                                    <input type="text" maxlength="1" class="w-10 h-12 text-center text-2xl border border-gray-300 rounded-md">
+                                    <input type="text" maxlength="1" class="w-10 h-12 text-center text-2xl border border-gray-300 rounded-md">
+                                    <input type="text" maxlength="1" class="w-10 h-12 text-center text-2xl border border-gray-300 rounded-md">
+                                </div>
+                                <p class="text-sm text-gray-600">Didn't receive the code?</p>
+                                <a href="#" class="text-sm text-blue-600 font-semibold">Resend Code (30s)</a>
+                                <div class="mt-auto text-sm">
+                                    <p class="text-gray-600">Or verify using:</p>
+                                    <a href="#" class="block text-blue-600 font-semibold mt-1">Send to WhatsApp Instead</a>
+                                    <a href="#" class="block text-blue-600 font-semibold mt-1">Use Email Instead</a>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="system-note">
+                            <p class="font-semibold mb-2">System Process:</p>
+                            <ul class="list-disc list-inside text-sm">
+                                <li>Auto-advances on correct OTP.</li>
+                                <li>3 attempts maximum.</li>
+                                <li>Code expires in 5 minutes.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Receipt Upload -->
+                <div class="section-card">
+                    <div class="section-header"><h3 class="text-xl font-bold">STEP 4: RECEIPT UPLOAD</h3></div>
+                    <div class="section-content">
+                        <div class="phone-mockup">
+                           <div class="mockup-content">
+                                <h4 class="text-lg font-bold">Upload Your Receipt</h4>
+                                <div class="my-4 p-4 border-2 border-dashed border-gray-300 rounded-lg flex-grow flex flex-col items-center justify-center bg-gray-50">
+                                    <i class="fa-solid fa-camera text-5xl text-gray-400"></i>
+                                    <p class="mt-2 text-sm font-semibold text-gray-600">Click to take photo<br>or upload receipt</p>
+                                </div>
+                                <div class="grid grid-cols-2 gap-2 text-sm">
+                                    <button class="bg-blue-600 text-white p-2 rounded-lg font-semibold"><i class="fa-solid fa-camera mr-1"></i> Take Photo</button>
+                                    <button class="bg-gray-200 text-gray-800 p-2 rounded-lg font-semibold"><i class="fa-solid fa-folder-open mr-1"></i> Upload File</button>
+                                </div>
+                                <div class="text-left text-xs text-gray-600 mt-4 overflow-y-auto">
+                                    <p class="font-bold mb-1">Requirements:</p>
+                                    <ul class="list-disc list-inside space-y-1">
+                                        <li>Full receipt must be visible</li>
+                                        <li>Shop name clearly shown</li>
+                                        <li>Items and prices readable</li>
+                                        <li>Date must be visible</li>
+                                    </ul>
+                                </div>
+                           </div>
+                        </div>
+                        <div class="system-note"><p><strong class="font-semibold">Action:</strong> Opens native camera or file selector.</p></div>
+                    </div>
+                </div>
+
+                <!-- Step 5: Receipt Preview -->
+                <div class="section-card">
+                    <div class="section-header"><h3 class="text-xl font-bold">STEP 5: RECEIPT PREVIEW</h3></div>
+                    <div class="section-content">
+                        <div class="phone-mockup">
+                            <div class="mockup-content">
+                                <h4 class="text-lg font-bold">Review Your Receipt Photo</h4>
+                                <div class="my-4 border border-gray-300 rounded-lg flex-grow flex items-center justify-center bg-gray-200">
+                                    <img src="https://placehold.co/250x400/cccccc/333333?text=Receipt+Preview" alt="Receipt Preview" class="object-contain max-h-full rounded-md">
+                                </div>
+                                <div class="text-left text-sm text-gray-700">
+                                    <p class="font-bold mb-2">Quality Check:</p>
+                                    <p><i class="fa-solid fa-check text-green-500 mr-2"></i>Image is clear</p>
+                                    <p><i class="fa-solid fa-check text-green-500 mr-2"></i>Text is readable</p>
+                                    <p><i class="fa-solid fa-check text-green-500 mr-2"></i>Complete receipt visible</p>
+                                </div>
+                                 <div class="grid grid-cols-2 gap-2 text-sm mt-4">
+                                    <button class="bg-gray-200 text-gray-800 p-2 rounded-lg font-semibold"><i class="fa-solid fa-rotate-right mr-1"></i> Retake</button>
+                                    <button class="bg-green-600 text-white p-2 rounded-lg font-semibold"><i class="fa-solid fa-check mr-1"></i> Use Photo</button>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="system-note">
+                            <p class="font-semibold mb-2">System Process:</p>
+                            <ul class="list-disc list-inside text-sm">
+                                <li>AI performs initial quality check.</li>
+                                <li>Warns user if image is blurry or dark.</li>
+                                <li>Customer can retake or proceed.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6: Customer Details -->
+                <div class="section-card">
+                    <div class="section-header"><h3 class="text-xl font-bold">STEP 6: CUSTOMER DETAILS</h3></div>
+                    <div class="section-content">
+                        <div class="phone-mockup">
+                            <div class="mockup-content text-left text-xs overflow-y-auto">
+                                <h4 class="text-lg font-bold text-center mb-4">Complete Your Information</h4>
+                                <label class="font-semibold">Full Name *</label>
+                                <input type="text" class="w-full p-2 border rounded-md mb-2">
+                                <label class="font-semibold">IC Number (Last 4 digits) *</label>
+                                <div class="flex items-center">
+                                    <span class="text-gray-500 mr-1">XXXX-XX-</span>
+                                    <input type="text" placeholder="1234" class="w-full p-2 border rounded-md mb-2">
+                                </div>
+                                <label class="font-semibold">Email Address *</label>
+                                <input type="email" class="w-full p-2 border rounded-md mb-2">
+                                <label class="font-semibold">Purchase Date *</label>
+                                <div class="relative">
+                                    <input type="text" value="15/01/2025" class="w-full p-2 border rounded-md mb-2 pr-8">
+                                    <i class="fa-solid fa-calendar absolute top-2.5 right-2 text-gray-400"></i>
+                                </div>
+                                <a href="#" class="text-blue-600 text-xs">Change if incorrect</a>
+                                
+                                <label class="font-semibold mt-2">Shop Location *</label>
+                                <select class="w-full p-2 border rounded-md mb-2">
+                                    <option>Baking Store KL Branch</option>
+                                    <option>Baking Store PJ Branch</option>
+                                </select>
+                                <a href="#" class="text-blue-600 text-xs">Select Different Shop</a>
+
+                                <div class="flex items-center mt-4">
+                                    <input type="checkbox" id="terms" class="mr-2">
+                                    <label for="terms">I agree to the <a href="#" class="text-blue-600">T&Cs</a></label>
+                                </div>
+
+                                <button class="w-full bg-amber-500 text-gray-900 font-bold p-3 rounded-lg mt-4">SUBMIT ENTRY</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 7: Processing -->
+                <div class="section-card">
+                    <div class="section-header"><h3 class="text-xl font-bold">STEP 7: PROCESSING SCREEN</h3></div>
+                    <div class="section-content">
+                        <div class="phone-mockup">
+                            <div class="mockup-content justify-center">
+                                <i class="fa-solid fa-arrows-rotate text-5xl text-amber-500 animate-spin"></i>
+                                <h4 class="text-xl font-bold mt-4">Processing Your Receipt</h4>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5 my-4">
+                                    <div class="bg-amber-500 h-2.5 rounded-full" style="width: 60%"></div>
+                                </div>
+                                <div class="text-left text-sm space-y-1 text-gray-600">
+                                    <p><i class="fa-solid fa-check text-green-500 mr-2"></i>Scanning receipt</p>
+                                    <p><i class="fa-solid fa-check text-green-500 mr-2"></i>Identifying shop</p>
+                                    <p><span class="inline-block w-6 text-center animate-pulse">⏳</span>Finding Rich's products...</p>
+                                    <p><span class="inline-block w-6 text-center animate-pulse">⏳</span>Calculating total amount...</p>
+                                    <p><span class="inline-block w-6 text-center animate-pulse">⏳</span>Verifying eligibility...</p>
+                                </div>
+                                <p class="text-xs text-gray-500 mt-auto">This may take 10-15 seconds. Please don't close this page.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 8A: Success -->
+                <div class="section-card">
+                    <div class="section-header bg-green-50"><h3 class="text-xl font-bold text-green-800">STEP 8A: SUCCESS CONFIRMATION</h3></div>
+                    <div class="section-content">
+                        <div class="phone-mockup">
+                            <div class="mockup-content text-sm overflow-y-auto">
+                                <i class="fa-solid fa-party-horn text-5xl text-green-500"></i>
+                                <h4 class="text-xl font-bold mt-2 text-green-700">SUBMISSION SUCCESSFUL!</h4>
+                                <div class="bg-green-100 p-2 rounded-lg my-2">
+                                    <p>Ref No: <strong class="font-mono">#RCH2025-0001234</strong></p>
+                                </div>
+                                <div class="text-left bg-gray-100 p-3 rounded-lg">
+                                    <p class="font-bold mb-1">Receipt Details:</p>
+                                    <p><strong>Shop:</strong> Baking Store KL</p>
+                                    <p><strong>Date:</strong> 15/01/2025</p>
+                                    <p class="font-bold mt-2 mb-1">Products Detected:</p>
+                                    <p>• Rich's Gold Label 1L - RM23.90</p>
+                                    <p>• Rich's Whipping Cream - RM22.00</p>
+                                    <hr class="my-2">
+                                    <p class="font-bold">Total: RM45.90 <i class="fa-solid fa-check text-green-500"></i></p>
+                                </div>
+                                <p class="mt-2 text-center p-2 rounded-lg bg-yellow-100 text-yellow-800 font-semibold">Status: ⏳ Pending Admin Verification</p>
+                                 <div class="text-left text-xs mt-2">
+                                    <p class="font-bold mb-1">What happens next:</p>
+                                    <ul class="list-disc list-inside space-y-1">
+                                        <li>Admin review within 24 hours</li>
+                                        <li>SMS notification once approved</li>
+                                    </ul>
+                                </div>
+                                <div class="mt-auto space-y-2 text-xs">
+                                    <button class="w-full bg-amber-500 text-gray-900 font-bold p-2 rounded-lg">Submit Another Receipt</button>
+                                    <button class="w-full bg-gray-200 text-gray-800 font-bold p-2 rounded-lg">Track My Entries</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 8B: Manual Review -->
+                <div class="section-card">
+                     <div class="section-header bg-yellow-50"><h3 class="text-xl font-bold text-yellow-800">STEP 8B: MANUAL REVIEW</h3></div>
+                    <div class="section-content">
+                        <div class="phone-mockup">
+                            <div class="mockup-content justify-center">
+                                <i class="fa-solid fa-user-clock text-5xl text-yellow-500"></i>
+                                <h4 class="text-xl font-bold mt-2 text-yellow-700">MANUAL VERIFICATION NEEDED</h4>
+                                <div class="bg-yellow-100 p-2 rounded-lg my-2">
+                                    <p>Ref No: <strong class="font-mono">#RCH2025-0001234</strong></p>
+                                </div>
+                                <p class="text-sm">Your receipt needs manual review because:</p>
+                                <ul class="text-sm list-disc list-inside my-2 bg-gray-100 p-3 rounded-lg">
+                                    <li>Some items are unclear</li>
+                                    <li>Need to verify product details</li>
+                                </ul>
+                                <p class="text-sm font-semibold">Our team will review it within 48 hours.</p>
+                                <div class="mt-auto space-y-2">
+                                    <button class="w-full bg-amber-500 text-gray-900 font-bold p-3 rounded-lg">Submit Another Receipt</button>
+                                    <button class="w-full bg-gray-200 text-gray-800 font-bold p-3 rounded-lg">Track Status</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Error Scenarios -->
+        <div class="mt-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Error Scenarios</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Error 1: Poor Image -->
+                <div class="section-card border-t-4 border-red-500">
+                    <div class="section-header"><h3 class="text-xl font-bold text-red-700">ERROR 1: POOR IMAGE QUALITY</h3></div>
+                    <div class="section-content">
+                       <div class="phone-mockup">
+                            <div class="mockup-content justify-center">
+                                <i class="fa-solid fa-triangle-exclamation text-5xl text-red-500"></i>
+                                <h4 class="text-xl font-bold mt-2 text-red-700">IMAGE QUALITY ISSUE</h4>
+                                <p class="my-4">We cannot read your receipt clearly.</p>
+                                <p class="font-semibold">Please retake with:</p>
+                                <ul class="text-sm list-disc list-inside my-2 bg-gray-100 p-3 rounded-lg">
+                                    <li>Better lighting</li>
+                                    <li>Steady hands</li>
+                                    <li>All text visible</li>
+                                </ul>
+                                <button class="mt-auto bg-red-600 text-white font-bold p-3 rounded-lg">RETAKE PHOTO</button>
+                            </div>
+                       </div>
+                    </div>
+                </div>
+                <!-- Error 2: No Products -->
+                <div class="section-card border-t-4 border-red-500">
+                    <div class="section-header"><h3 class="text-xl font-bold text-red-700">ERROR 2: NO PRODUCTS FOUND</h3></div>
+                    <div class="section-content">
+                       <div class="phone-mockup">
+                            <div class="mockup-content justify-center">
+                                <i class="fa-solid fa-magnifying-glass-minus text-5xl text-red-500"></i>
+                                <h4 class="text-xl font-bold mt-2 text-red-700">NO ELIGIBLE PRODUCTS</h4>
+                                <p class="my-4">We couldn't find any Rich's products on this receipt.</p>
+                                <p class="font-semibold">Eligible products include:</p>
+                                <ul class="text-xs list-disc list-inside my-2 bg-gray-100 p-2 rounded-lg">
+                                    <li>Rich's Gold Label, Whipping Cream, Cooking Cream, Topping</li>
+                                </ul>
+                                <button class="mt-auto bg-amber-500 text-gray-900 font-bold p-3 rounded-lg">UPLOAD NEW RECEIPT</button>
+                            </div>
+                       </div>
+                    </div>
+                </div>
+                <!-- Error 3: Below Min Amount -->
+                <div class="section-card border-t-4 border-orange-500">
+                    <div class="section-header"><h3 class="text-xl font-bold text-orange-700">ERROR 3: MINIMUM NOT MET</h3></div>
+                    <div class="section-content">
+                       <div class="phone-mockup">
+                            <div class="mockup-content justify-center">
+                                <i class="fa-solid fa-circle-exclamation text-5xl text-orange-500"></i>
+                                <h4 class="text-xl font-bold mt-2 text-orange-700">AMOUNT NOT MET</h4>
+                                <p class="my-4 font-semibold">Products found:</p>
+                                <p class="text-sm">• Rich's Gold Label - RM23.90</p>
+                                <div class="my-4 text-center bg-orange-100 p-3 rounded-lg">
+                                    <p>Total: <strong class="text-xl">RM23.90</strong></p>
+                                    <p class="text-xs">Minimum required: RM30.00</p>
+                                    <p class="text-xs text-red-600 font-semibold">You need: RM6.10 more</p>
+                                </div>
+                                <button class="mt-auto bg-amber-500 text-gray-900 font-bold p-3 rounded-lg">UPLOAD NEW RECEIPT</button>
+                            </div>
+                       </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Communications & Key Notes -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-16">
+             <!-- Communication Timeline -->
+            <div class="section-card">
+                <div class="section-header">
+                    <h2 class="text-2xl font-bold text-gray-900"><i class="fa-solid fa-comments mr-3 text-amber-500"></i>COMMUNICATION TIMELINE</h2>
+                </div>
+                <div class="section-content space-y-6">
+                    <div>
+                        <h4 class="font-bold text-lg">Immediate (0-1 min)</h4>
+                        <p class="text-gray-600 ml-4 border-l-2 border-gray-200 pl-4 mt-1">On-screen confirmation with reference number.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg">Within 1 hour (SMS)</h4>
+                        <div class="mt-2 p-4 rounded-lg bg-blue-100 text-blue-900 w-fit-content max-w-sm">
+                            <p><strong>Rich's Lucky Draw:</strong> Receipt received!<br>Ref: #RCH2025-0001234<br>Status: Under Review<br>We'll notify you within 24 hrs.<br>Track: richs.com.my/track</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg">Within 24 hours (Approved - SMS)</h4>
+                        <div class="mt-2 p-4 rounded-lg bg-green-100 text-green-900 w-fit-content max-w-sm">
+                            <p><strong>Rich's:</strong> ✓ Entry APPROVED!<br>Your entry #RCH2025-0001234 is confirmed. You're now in the lucky draw! Submit more receipts for more chances. Good luck!</p>
+                        </div>
+                    </div>
+                     <div>
+                        <h4 class="font-bold text-lg">Within 24 hours (Rejected - SMS)</h4>
+                        <div class="mt-2 p-4 rounded-lg bg-red-100 text-red-900 w-fit-content max-w-sm">
+                            <p><strong>Rich's:</strong> Entry not approved.<br>Ref: #RCH2025-0001234<br>Reason: Receipt unclear<br>Please resubmit with clearer photo.<br>Help: 03-12345678</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Notes -->
+            <div class="section-card">
+                <div class="section-header">
+                    <h2 class="text-2xl font-bold text-gray-900"><i class="fa-solid fa-lightbulb mr-3 text-amber-500"></i>KEY NOTES FOR MARKETING</h2>
+                </div>
+                <div class="section-content">
+                    <ul class="list-decimal list-inside space-y-4 text-lg">
+                        <li><strong>New Customer Definition:</strong> Anyone not in our database who has never submitted before.</li>
+                        <li><strong>OTP is mandatory</strong> for all new customers for security.</li>
+                        <li><strong>All fields are required</strong> for new customer submission.</li>
+                        <li><strong>Reference number format:</strong> RCH2025-XXXXXXX (unique).</li>
+                        <li><strong>Processing time commitment:</strong> 24 hours for normal, 48 hours for manual review.</li>
+                        <li><strong>Customer data collected:</strong> Phone, Email, Name, IC (last 4), Purchase details.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 text-sm text-gray-500">
+            <hr class="mb-4">
+            <p><strong>Document Version:</strong> 1.0 &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Date:</strong> January 2025 &nbsp;&nbsp;|&nbsp;&nbsp; <strong>For:</strong> Marketing Department Review</p>
+            <p><strong>Next Steps:</strong> Approve flow and provide feedback for modifications.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
